@@ -1,0 +1,477 @@
+/* ==========================================================================
+   1. RESET & VARIABLE PALET WARNA (COKSU & CREAM AESTHETIC)
+   ========================================================================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* Palet Warna Bumi Estetik */
+    --color-cream-bg: #F9F6F0;     /* Putih krem hangat, latar belakang lembut */
+    --color-cream-card: #F3ECE1;   /* Krem medium untuk kontras wadah */
+    --color-coksu-light: #D7C4B7;   /* Cokelat susu muda yang menenangkan */
+    --color-coksu-dark: #8C7462;    /* Cokelat susu pekat untuk aksen & tombol */
+    --color-umber-text: #4A3E3D;    /* Hitam kecokelatan untuk teks utama */
+    --color-sage: #A3B19B;          /* Hijau sage tipis pelengkap warna daun */
+    
+    /* Font */
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Inter', sans-serif;
+    
+    /* Efek Smooth */
+    --radius-editorial: 12px;
+    --radius-soft: 4px;
+    --transition-cozy: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream-bg);
+    color: var(--color-umber-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all var(--transition-cozy);
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==========================================================================
+   2. NAVBAR BOUTIQUE STYLING
+   ========================================================================== */
+.florist-nav {
+    position: fixed;
+    top: 0; left: 0; width: 100%;
+    background-color: rgba(249, 246, 240, 0.92);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(140, 116, 98, 0.08);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+}
+
+.nav-logo {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.nav-logo span {
+    color: var(--color-coksu-dark);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.nav-menu a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--color-coksu-dark);
+    opacity: 0.7;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    opacity: 1;
+    border-bottom: 1px solid var(--color-coksu-dark);
+}
+
+.btn-cart-wa {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.6rem 1.4rem;
+    border: 1px solid var(--color-coksu-dark);
+    border-radius: var(--radius-soft);
+}
+
+.btn-cart-wa:hover {
+    background-color: var(--color-coksu-dark);
+    color: white;
+}
+
+/* ==========================================================================
+   3. HERO SECTION (SPLIT SCREEN LAYOUT)
+   ========================================================================== */
+.hero-florist {
+    padding: 9.5rem 2rem 5rem 2rem;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-tag {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--color-coksu-dark);
+    margin-bottom: 1.2rem;
+}
+
+.hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title i {
+    font-style: italic;
+    color: var(--color-coksu-dark);
+}
+
+.hero-desc {
+    font-size: 1rem;
+    color: var(--color-umber-text);
+    opacity: 0.85;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+}
+
+.hero-btn-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.btn-brown-primary {
+    background-color: var(--color-coksu-dark);
+    color: white;
+    padding: 0.9rem 2rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: var(--radius-soft);
+}
+
+.btn-brown-primary:hover {
+    background-color: var(--color-umber-text);
+    transform: translateY(-2px);
+}
+
+.btn-text-link {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.btn-text-link:hover {
+    padding-left: 8px;
+}
+
+/* Bingkai Gambar Kanan Estetik */
+.aesthetic-frame {
+    width: 100%;
+    height: 480px;
+    border-radius: 120px 120px 0 0; /* Potongan lengkung asimetris estetik */
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(140, 116, 98, 0.1);
+    background-color: var(--color-cream-card);
+}
+
+.hero-image-side {
+    position: relative;
+}
+
+.badge-organic {
+    position: absolute;
+    bottom: 30px; left: -20px;
+    background-color: var(--color-cream-card);
+    color: var(--color-coksu-dark);
+    padding: 0.6rem 1.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: var(--radius-soft);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+}
+
+/* ==========================================================================
+   4. SIGNATURE COLLECTIONS (SHOP GRID)
+   ========================================================================== */
+.collection-section {
+    padding: 6rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title-center {
+    text-align: center;
+    margin-bottom: 4.5rem;
+}
+
+.section-title-center span {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--color-coksu-dark);
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.section-title-center h2 {
+    font-family: var(--font-serif);
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+}
+
+.section-title-center p {
+    font-size: 0.95rem;
+    color: var(--color-umber-text);
+    opacity: 0.7;
+    max-width: 520px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+.florist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.flower-card {
+    background-color: white;
+    border-radius: var(--radius-editorial);
+    overflow: hidden;
+    border: 1px solid rgba(140, 116, 98, 0.05);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.01);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flower-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(140, 116, 98, 0.08);
+}
+
+.flower-img-box {
+    position: relative;
+    height: 340px;
+    overflow: hidden;
+    background-color: var(--color-cream-card);
+}
+
+.flower-img-box img {
+    transition: transform 0.5s ease;
+}
+
+.flower-card:hover .flower-img-box img {
+    transform: scale(1.05);
+}
+
+.flower-badge {
+    position: absolute;
+    top: 15rem; left: 1.5rem;
+    top: 20px; left: 20px;
+    background-color: var(--color-cream-bg);
+    color: var(--color-coksu-dark);
+    padding: 0.3rem 0.8rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.flower-details {
+    padding: 1.8rem;
+}
+
+.flower-details h3 {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+}
+
+.flower-card-desc {
+    font-size: 0.9rem;
+    color: var(--color-umber-text);
+    opacity: 0.75;
+    margin-bottom: 1.8rem;
+    font-weight: 300;
+}
+
+.flower-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(140, 116, 98, 0.08);
+    padding-top: 1.2rem;
+}
+
+.flower-price {
+    font-weight: 600;
+    color: var(--color-coksu-dark);
+}
+
+.btn-order-flower {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--color-umber-text);
+    border-b: 1px solid var(--color-coksu-dark);
+    border-bottom: 1px solid var(--color-coksu-dark);
+    padding-bottom: 2px;
+}
+
+.btn-order-flower:hover {
+    color: var(--color-coksu-dark);
+}
+
+/* ==========================================================================
+   5. BRAND PHILOSOPHY
+   ========================================================================== */
+.florist-philosophy {
+    background-color: var(--color-cream-card);
+    padding: 8rem 2rem;
+    text-align: center;
+}
+
+.philosophy-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.philosophy-quote {
+    font-family: var(--font-serif);
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+    font-style: italic;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+}
+
+.philosophy-sub {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: var(--color-coksu-dark);
+}
+
+/* ==========================================================================
+   6. FOOTER STYLING
+   ========================================================================== */
+.florist-footer {
+    background-color: #3E3530; /* Cokelat gelap kopi murni untuk kedalaman penutup */
+    color: #E6E1DA;
+    padding: 5rem 2rem 2rem 2rem;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    padding-bottom: 3rem;
+}
+
+.footer-about h3 {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.footer-about p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    max-width: 380px;
+    font-weight: 300;
+}
+
+.footer-hours h4, .footer-contact h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+    color: var(--color-coksu-light);
+}
+
+.footer-hours p, .footer-contact p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+    font-weight: 300;
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 2rem;
+    font-size: 0.8rem;
+    color: #99918B;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE DESIGN (MEDIA QUERIES)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 3rem;
+    }
+    
+    .hero-btn-group {
+        justify-content: center;
+    }
+    
+    .aesthetic-frame {
+        height: 400px;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu, .nav-action {
+        display: none; /* Menyederhanakan tampilan navigasi seluler */
+    }
+}
